@@ -30,7 +30,7 @@ Figure 1: Register API button in BCDC
 
 ## Step 1 OpenAPI specification
 
-The first section of the ARGG submission form allows you to provide a URL to your OpenAPI specification to auto populate part of the form. Click 'yes' to provide a URL or click 'no' if you do not have an OpenAPI specification yet.
+The first section of the ARGG submission form allows you to provide a URL to your OpenAPI specification to auto-populate part of the form. Click 'yes' to provide a URL or click 'no' if you do not have an OpenAPI specification yet.
 
 If yes, please provide the URL directly to the JSON file as shown below (raw in GitHub).
 https://raw.githubusercontent.com/bcgov/api-specs/master/apiName/apiName.json
@@ -40,12 +40,18 @@ Although you may register an API without an OpenAPI specification, it is good pr
 
 ## Step 2 General API information
 
-
+The General API information section can be auto-populated using your OpenAPI spec from the previous section along with the ability to manually change any text. Required fields are marked with a red asterisks.
 
 ## Step 3 API owner information
 
+The API owner section is used to record the contact person to be listed in the API metadata record. If you are completing the ARGG submission form on behalf of the API owner, click no to provide your contact information to DataBC Gateway administrators. This will allow DataBC to contact you if follow-up question arise.
+
 ## Step 4 Metadata record
 
+ARGG will create a draft metadata record on your behalf once the submission form is submitted. If you already have a metadata record for the API providing it here will ensure that a redundant record is not created.
+
 ## Step 5 Access
+
+The access section is used in the creation of a draft metadata record and includes the exact values found in the BC Data Catalogue.
 
 ## Step 6 API Gateway
