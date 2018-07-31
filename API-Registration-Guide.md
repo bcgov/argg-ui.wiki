@@ -18,3 +18,6 @@ In order to use ARGG you need to have an IDIR account.
 Navigate to [ARGG](https://argg.apps.gov.bc.ca/int/) at the URL below or click the 'Register API' button shown when you log into the [BC Data Catalogue](https://catalogue.data.gov.bc.ca/).
 
 [https://argg.apps.gov.bc.ca/int/](https://argg.apps.gov.bc.ca/int/)
+
+![argg-reg-btn](https://github.com/bcgov/argg-ui/blob/master/img/argg-reg-btn.jpg)
+Figure 1: Register API button in BCDC
