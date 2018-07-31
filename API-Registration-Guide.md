@@ -5,12 +5,12 @@ Table of Contents:
 
 - [API Registration Generator application](#api-registration-generator-application)
 - [Getting access to ARGG](#getting-access-to-argg)
-- [Step 1: OpenAPI specification](#openapi-specification)
-- [Step 2: General API information](#general-api-information)
-- [Step 3: API owner information](#api-owner-information)
-- [Step 4: Metadata record](#metadata-record)
-- [Step 5: Access](#access)
-- [Step 6: API Gateway](#api-gateway)
+- [Step 1: OpenAPI specification](#step-1-openapi-specification)
+- [Step 2: General API information](#step-2-general-api-information)
+- [Step 3: API owner information](#step-3-api-owner-information)
+- [Step 4: Metadata record](#step-4-metadata-record)
+- [Step 5: Access](#step-5-access)
+- [Step 6: API Gateway](#step-6-api-gateway)
 ---
 
 ## API Registration Generator application
@@ -28,14 +28,14 @@ Navigate to [ARGG](https://argg.apps.gov.bc.ca/int/) at the URL below or click t
 ![argg-reg-btn](https://github.com/bcgov/argg-ui/blob/master/img/argg-reg-btn.jpg)
 Figure 1: Register API button in BCDC
 
-## Step 1: OpenAPI specification
+## Step 1 OpenAPI specification
 
-## Step 2: General API information
+## Step 2 General API information
 
-## Step 3: API owner information
+## Step 3 API owner information
 
-## Step 4: Metadata record
+## Step 4 Metadata record
 
-## Step 5: Access
+## Step 5 Access
 
-## Step 6: API Gateway
+## Step 6 API Gateway
