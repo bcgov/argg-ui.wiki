@@ -55,3 +55,5 @@ ARGG will create a draft metadata record on your behalf once the submission form
 The access section is used in the creation of a draft metadata record and includes the exact values found in the BC Data Catalogue.
 
 ## Step 6 API Gateway
+
+Registration with the API Gateway is optional. If you wish to make use of the API Gateway click 'Yes' and fill out the new fields which appear on your screen.
