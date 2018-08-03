@@ -15,7 +15,7 @@ Table of Contents:
 
 ## API Registration Generator application
 
-The API Registration Generator (ARGG) provides a means to register an API with the BC Data Catalog and to optionally opt in to DataBC's API gateway. The API Gateway provides additional capabilities on top of an existing API.
+The API Registration Generator (ARGG) provides a means to register an API with the BC Data Catalog and to optionally opt in to the DataBC API gateway. The API Gateway provides additional capabilities on top of an existing API.
 
 In order to use ARGG you need to have an IDIR account.
 
