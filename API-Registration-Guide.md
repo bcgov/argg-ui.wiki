@@ -17,7 +17,7 @@ Table of Contents:
 
 The API Registration Generator (ARGG) provides a means to register an API with the BC Data Catalog and to optionally opt in to the DataBC API gateway. The API Gateway provides additional capabilities on top of an existing API.
 
-In order to use ARGG you need to have an IDIR account.
+To use ARGG you need to have an IDIR account.
 
 ## Getting access to ARGG
 
@@ -40,7 +40,7 @@ Although you may register an API without an OpenAPI specification, it is good pr
 
 ## Step 2 General API information
 
-The General API information section can be auto-populated using your OpenAPI spec from the previous section along with the ability to manually change any text. Required fields are marked with a red asterisks.
+The General API information section can be auto-populated using your OpenAPI spec from the previous section along with the ability to manually change any text. Required fields are marked with a red asterisk.
 
 ## Step 3 API owner information
 
