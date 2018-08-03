@@ -33,7 +33,7 @@ Figure 1: Register API button in BCDC
 The first section of the ARGG submission form allows you to provide a URL to your OpenAPI specification to auto-populate part of the form. Click 'yes' to provide a URL or click 'no' if you do not have an OpenAPI specification yet.
 
 If yes, please provide the public URL directly to the JSON file as shown below (raw in GitHub).
-https://raw.githubusercontent.com/bcgov/api-specs/master/apiName/apiName.json
+https://raw.githubusercontent.com/bcgov/api-specs/master/bcgnws/bcgnws.json
 
 Although you may register an API without an OpenAPI specification, it is good practice to provide a specification file for all RESTful APIs in the **OpenAPI (3.x) format**. Specification files can be hosted in the GitHub [api-specs](https://github.com/bcgov/api-specs) repository. 
 
