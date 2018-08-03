@@ -50,7 +50,7 @@ The API owner section is used to record the contact person to be listed in the A
 
 ## Step 4 Metadata record
 
-ARGG will create a draft metadata record on your behalf once the submission form is submitted. If you already have a published metadata record for the API providing it here will ensure that a redundant record is not created.
+ARGG will create a draft metadata record on your behalf once the submission form is complete. If you already have a published metadata record for the API, providing it here will ensure that another record is not created.
 
 ## Step 5 Access
 
