@@ -46,7 +46,7 @@ The General API information section can be auto-populated using your OpenAPI spe
 
 ## Step 3 API owner information
 
-The API owner section is used to record the contact person to be listed in the API metadata record. If you are completing the ARGG submission form on behalf of the API owner, click no to provide your contact information to DataBC Gateway administrators. This will allow DataBC to contact you if follow-up question arise.
+The API owner section is used to record the contact person to be listed in the API metadata record. If you are completing the ARGG submission form on behalf of the API owner, click no to provide your additional contact information to DataBC Gateway administrators. This will allow DataBC to contact you if follow-up question arise.
 
 ## Step 4 Metadata record
 
