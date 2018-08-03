@@ -59,3 +59,7 @@ The access section is used in the creation of a draft metadata record and includ
 ## Step 6 API Gateway
 
 Registration with the API Gateway is optional. If you wish to make use of the API Gateway click 'Yes' and fill out the new fields which appear on your screen.
+
+Throttling Access: This feature allows you to limit the maximum number of requests that can be submitted to your API per timeframe. If you select 'yes', a DataBC administrator will get in touch with you to define the exact values.
+
+Restricting access with API keys: If enabled, this feature will require users to provide an API key to send requests to your API. As with rate limiting, a DataBC administrator will get in touch with you to confirm the details.
