@@ -30,7 +30,7 @@ Figure 1: Register API button in BCDC
 
 ## Step 1 OpenAPI specification
 
-The first section of the submission form requires a URL to the OpenAPI specification for the API you wish to register. Providing this URL will auto-populate part of the form. 
+The first section of the submission form requires a URL to the OpenAPI specification for the API you wish to register. Providing this URL will auto-populate part of the form. Examples can be found in the **[bcgov/api-specs](https://github.com/bcgov/api-specs)** repository. 
 
 Please provide the public URL directly to the JSON file as shown below (raw in GitHub).
 https://raw.githubusercontent.com/bcgov/api-specs/master/bcgnws/bcgnws.json
