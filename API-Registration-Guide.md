@@ -35,7 +35,7 @@ The first section of the submission form requires a URL to the OpenAPI specifica
 Please provide the public URL directly to the JSON file as shown below (raw in GitHub).
 https://raw.githubusercontent.com/bcgov/api-specs/master/bcgnws/bcgnws.json
 
-Although you may register an API without an OpenAPI specification, it is good practice to provide a specification file for all RESTful APIs in the **OpenAPI (3.x) format**. Specification files can be hosted in the GitHub [bcgov/api-specs](https://github.com/bcgov/api-specs) repository. 
+Although you may begin the registration process without an OpenAPI specification, it is good practice to provide a specification file for all RESTful APIs in the **OpenAPI (3.x) format**. Specification files can be hosted in the GitHub [bcgov/api-specs](https://github.com/bcgov/api-specs) repository. 
 
 **If IDIR authentication is required** for your specification file, it can also be hosted in the [B.C. Data Catalogue](https://catalogue.data.gov.bc.ca/).
 
